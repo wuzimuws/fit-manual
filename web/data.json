@@ -806,7 +806,7 @@
    {
     "name": "「吃得干净」到底指什么",
     "lead": "",
-    "n": 4,
+    "n": 3,
     "id": "t-4-3"
    },
    {
@@ -950,23 +950,6 @@
    },
    {
     "no": 8,
-    "title": "真的可以吃那么多吗？",
-    "sec_no": 4,
-    "sec": "饮食",
-    "theme": "「吃得干净」到底指什么",
-    "file": "04-饮食.md",
-    "mirror": null,
-    "总结性建议": "很多人觉得按照上面计算的量吃得太多了，在严格记录饮食、计算摄入热量、保持运动强度的情况下，完全可以按照上边计算的量来吃。",
-    "具体地": "<p>状态好不好，可以连续两周看这四个指标：</p><ul><li data-i=\"1\">训练重量能维持或缓慢上升</li><li data-i=\"1\">睡眠正常</li><li data-i=\"1\">白天不困</li><li data-i=\"1\">饥饿与暴食冲动稳定可控</li><li data-i=\"1\">每周掉重/增重不超过 0.5 kg。</li></ul>",
-    "为什么": "饮食方案是否合适，不靠主观感觉 “吃得太多” 判断，而是看：每周体重、训练容量不持续下滑、瘦体重得以保留、睡眠和饥饿状态可控；这些指标达标，就说明在制造脂肪缺口的同时，足够的碳水保护了训练能力与肌肉。",
-    "主观证据等级": "A",
-    "来源": "<a href=\"https://pubmed.ncbi.nlm.nih.gov/24864135/\" target=\"_blank\" rel=\"noopener noreferrer\">Helms, E. R., Aragon, A. A., &amp; Fitschen, P. J. (2014). Evidence-based recommendations for natural bodybuilding contest preparation: Nutrition and supplementation. Journal of the International Society of Sports Nutrition, 11(1), 20.</a>",
-    "anchor": "c-4-8",
-    "level": "A",
-    "src_done": true
-   },
-   {
-    "no": 9,
     "title": "训练日和休息日，该吃一样多吗？",
     "sec_no": 4,
     "sec": "饮食",
@@ -978,12 +961,12 @@
     "为什么": "根据 赫尔姆斯的观点，力量训练日和休息日的热量消耗差在 300 kcal 左右，如果嫌麻烦，也可以保持同样的摄入量。如果分别设定摄入目标，训练日的热量缺口可以只留一点点，但注意：不要将休息日的热量缺口拉大到 500 kcal 以上。",
     "主观证据等级": "B",
     "来源": "<a href=\"https://book.douban.com/subject/35170843/\" target=\"_blank\" rel=\"noopener noreferrer\">赫尔姆斯 E, 摩根 A, 瓦尔迪兹 A. 肌肉与力量全书: 用严谨的科学构建关于健身的完整知识体系 [M]. Ruki, 译. 北京: 人民邮电出版社, 2020.</a>",
-    "anchor": "c-4-9",
+    "anchor": "c-4-8",
     "level": "B",
     "src_done": true
    },
    {
-    "no": 10,
+    "no": 9,
     "title": "「吃得干净」到底指什么？",
     "sec_no": 4,
     "sec": "饮食",
@@ -995,12 +978,12 @@
     "为什么": "「干净」饮食的优势：食材配料短、容易识别，方便稳定控制宏量、提升膳食营养密度。超加工食品并非不能吃，其问题在于：高适口性，削弱饱腹感信号、升高无意识超额进食的风险；营养密度偏低，挤占微量营养素、膳食纤维的空间；高糖高脂的超加工食品容易诱发渴求、暴食冲动。",
     "主观证据等级": "A",
     "来源": "<a href=\"https://pubmed.ncbi.nlm.nih.gov/28322183/\" target=\"_blank\" rel=\"noopener noreferrer\">Monteiro, C. A., Cannon, G., Moubarac, J. C., et al. (2018). The NOVA food classification system. Public Health Nutrition.</a><br><a href=\"https://pubmed.ncbi.nlm.nih.gov/41058900/\" target=\"_blank\" rel=\"noopener noreferrer\">Pilař, J., &amp; Šeblová, K. (2024). Food and mood: How clean eating content on social media influences affect and body satisfaction in women. Appetite, 196, 107456.</a>",
-    "anchor": "c-4-10",
+    "anchor": "c-4-9",
     "level": "A",
     "src_done": true
    },
    {
-    "no": 11,
+    "no": 10,
     "title": "一定要「吃得干净」吗？",
     "sec_no": 4,
     "sec": "饮食",
@@ -1009,15 +992,15 @@
     "mirror": null,
     "总结性建议": "不是，「吃得干净」仅是一套食物选择思路，从营养学上讲，只要总热量、蛋白达标，蛋白粉、面包、糖水这类所谓 “不干净食物”，一样可以用来达成增肌减脂目标；食物的价值由营养构成决定，不是二元好坏标签。但「干净」饮食更容易进行热量控制。",
     "具体地": "「干净」食材配料短、容易识别，方便稳定控制宏量、提升膳食营养密度；",
-    "为什么": "健身圈口语里说的 “吃得干净”，是一套食物选择思路，而不是营养学正式名词。在热量、宏量完全匹配的条件下，加工食品可以作为临时燃料。但不推荐长期大量依赖，最核心原因是：它容易破坏食欲调节、升高无意识超额进食的风险，长期和代谢、慢病风险升高相关。参见第<a data-go=\"c-4-8\" title=\"跳到 4. 真的可以吃那么多吗？\">8</a>条。",
+    "为什么": "健身圈口语里说的 “吃得干净”，是一套食物选择思路，而不是营养学正式名词。在热量、宏量完全匹配的条件下，加工食品可以作为临时燃料。但不推荐长期大量依赖，最核心原因是：它容易破坏食欲调节、升高无意识超额进食的风险，长期和代谢、慢病风险升高相关。",
     "主观证据等级": "A",
     "来源": "<a href=\"https://pubmed.ncbi.nlm.nih.gov/28322183/\" target=\"_blank\" rel=\"noopener noreferrer\">Monteiro, C. A., Cannon, G., Moubarac, J. C., et al. (2018). The NOVA food classification system. Public Health Nutrition.</a>",
-    "anchor": "c-4-11",
+    "anchor": "c-4-10",
     "level": "A",
     "src_done": true
    },
    {
-    "no": 12,
+    "no": 11,
     "title": "一天该喝多少水？",
     "sec_no": 4,
     "sec": "饮食",
@@ -1029,12 +1012,12 @@
     "为什么": "对于力量训练、减脂人群，充足饮水不只是解渴，它关系到训练表现、蛋白质代谢、脂肪动员、食欲调控、恢复；脱水到体重的 2%，力量、爆发力就会明显下滑。缺水会升高心率、增加主观疲劳、降低力量和重复次数； 充足水分有利于含氮废物顺利排泄，有利于蛋白质代谢；脂肪的水解、转运都需要水作为反应介质。超过需求的大量饮水，不会带来额外减脂收益；短时间极速大量饮水，存在低钠血症风险。优先以尿液浅黄、晨起体重稳定作为判断标准，而不是硬死磕数字。",
     "主观证据等级": "A",
     "来源": "<a href=\"https://book.douban.com/subject/35885945/\" target=\"_blank\" rel=\"noopener noreferrer\">中国营养学会. 中国居民膳食指南（2022） [M]. 北京：人民卫生出版社，2022.</a><br><a href=\"https://pubmed.ncbi.nlm.nih.gov/17887814/\" target=\"_blank\" rel=\"noopener noreferrer\">Judelson, D. A., Maresh, C. M., Anderson, J. M., Armstrong, L. E., Casa, D. J., Kraemer, W. J., &amp; Volek, J. S. (2007). Hydration and muscular performance: Does fluid balance affect strength, power and high-intensity endurance? Sports Medicine, 37(10), 907–921.</a>",
-    "anchor": "c-4-12",
+    "anchor": "c-4-11",
     "level": "A",
     "src_done": true
    },
    {
-    "no": 13,
+    "no": 12,
     "title": "盐该吃多少？",
     "sec_no": 4,
     "sec": "饮食",
@@ -1046,12 +1029,12 @@
     "为什么": "钠摄入过多会导致血压升高和储水。储水这一项最直接，它会骗你的体重秤（第 <a data-go=\"c-4-2\" title=\"跳到 4. 饮食到底该怎么吃？\">2</a> 条）。控盐等于让体重这个指标重新可信。",
     "主观证据等级": "A",
     "来源": "<a href=\"https://book.douban.com/subject/35885945/\" target=\"_blank\" rel=\"noopener noreferrer\">中国营养学会. 中国居民膳食指南（2022） [M]. 北京：人民卫生出版社，2022.</a><br><a href=\"https://pubmed.ncbi.nlm.nih.gov/17277604/\" target=\"_blank\" rel=\"noopener noreferrer\">Sawka, M. N., Burke, L. M., Eichner, E. R., Maughan, R. J., Montain, S. J., &amp; Stachenfeld, N. S. (2007). ACSM position stand: Exercise and fluid replacement. Medicine &amp; Science in Sports &amp; Exercise, 39(2), 377–390.</a>",
-    "anchor": "c-4-13",
+    "anchor": "c-4-12",
     "level": "A",
     "src_done": true
    },
    {
-    "no": 14,
+    "no": 13,
     "title": "明明没吃咸，为什么还会钠超标？",
     "sec_no": 4,
     "sec": "饮食",
@@ -1063,12 +1046,12 @@
     "为什么": "做菜时盐放得很少、但生抽蚝油鸡精一样没停，加起来比直接放盐还多。一定要注意甄别日常生活中的食盐刺客！",
     "主观证据等级": "A",
     "来源": "<a href=\"https://book.douban.com/subject/35885945/\" target=\"_blank\" rel=\"noopener noreferrer\">中国营养学会. 中国居民膳食指南（2022） [M]. 北京：人民卫生出版社，2022.</a>",
-    "anchor": "c-4-14",
+    "anchor": "c-4-13",
     "level": "A",
     "src_done": true
    },
    {
-    "no": 15,
+    "no": 14,
     "title": "外卖能不能吃？",
     "sec_no": 4,
     "sec": "饮食",
@@ -1080,12 +1063,12 @@
     "为什么": "外卖是控盐最大的敌人，它的咸度是按「好吃」设计的，不是按你的血压设计的。一顿外卖的钠经常是全天额度的两倍以上，而且你完全看不见他放了多少。",
     "主观证据等级": "B",
     "来源": "无",
-    "anchor": "c-4-15",
+    "anchor": "c-4-14",
     "level": "B",
     "src_done": true
    },
    {
-    "no": 16,
+    "no": 15,
     "title": "主食该怎么选？",
     "sec_no": 4,
     "sec": "饮食",
@@ -1097,12 +1080,12 @@
     "为什么": "<p>低中GI食物可以降低胰岛素波动，谷物、薯类、豆类主食饱腹感持久、微量元素和膳食纤维多。</p><p>精加工把纤维、维生素和「需要嚼」这几样都拿掉了，剩下的主要是热量和吸收快的碳水。饱腹感差，你自然就会吃得更多，光靠少吃是很难补回来的。</p><p>训练前吃快碳：消化快、纤维少，胃排空快，不容易胀气顶肚子，能快速给肌肉供能，保证训练发力状态； 训练后吃快碳：训练让肌肉的葡萄糖转运通道（GLUT4）打开，快碳能快速升高血糖，加快肌糖原回填；同时适度胰岛素帮助蛋白质吸收，利于肌肉修复。</p>",
     "主观证据等级": "A",
     "来源": "<a href=\"https://pubmed.ncbi.nlm.nih.gov/30068354/\" target=\"_blank\" rel=\"noopener noreferrer\">KERKSICK C M, WILBORN C D, ROBERTS M D, et al. ISSN exercise &amp; sports nutrition review update: research &amp; recommendations [J]. Journal of the International Society of Sports Nutrition, 2018, 15(1): 38.</a><br><a href=\"https://pubmed.ncbi.nlm.nih.gov/27789774/\" target=\"_blank\" rel=\"noopener noreferrer\">HAWLEY J A, LEIGHTON B, BURKE L M, et al. Postexercise muscle glycogen resynthesis in humans [J]. Journal of Applied Physiology, 2016, 120(10): 1137-1146.</a>",
-    "anchor": "c-4-16",
+    "anchor": "c-4-15",
     "level": "A",
     "src_done": true
    },
    {
-    "no": 17,
+    "no": 16,
     "title": "有没有食材清单方便采购？",
     "sec_no": 4,
     "sec": "饮食",
@@ -1114,12 +1097,12 @@
     "为什么": "靠规则吃饭太累，靠清单吃饭简单。另外注意土豆那一条——<strong>蒸熟放凉之后淀粉会转成抗性淀粉</strong>，血糖上升更平缓，也更容易被肠道菌群利用。同一个土豆，热吃和凉吃不一样。",
     "主观证据等级": "B",
     "来源": "<a href=\"https://book.douban.com/subject/35885945/\" target=\"_blank\" rel=\"noopener noreferrer\">中国营养学会. 中国居民膳食指南（2022） [M]. 北京：人民卫生出版社，2022.</a>",
-    "anchor": "c-4-17",
+    "anchor": "c-4-16",
     "level": "B",
     "src_done": true
    },
    {
-    "no": 18,
+    "no": 17,
     "title": "膳食纤维怎么吃够？",
     "sec_no": 4,
     "sec": "饮食",
@@ -1131,12 +1114,12 @@
     "为什么": "<ul><li data-i=\"1\"><strong>通便</strong>：不可溶性纤维（糙米、麦麸）增加粪便体积、缩短肠道停留时间。</li><li data-i=\"1\"><strong>喂菌群</strong>：可溶性纤维（燕麦、奇亚籽、果胶）被肠道菌群发酵，产生短链脂肪酸，维持肠道屏障。</li><li data-i=\"1\"><strong>平血糖</strong>：可溶性纤维延缓胃排空，餐后血糖上升更平缓。</li><li data-i=\"1\"><strong>降血脂</strong>：结合胆汁酸，减少胆固醇吸收。</li><li data-i=\"1\"><strong>扛饿</strong>：增加饱腹感，有助控制总热量。</li><li data-i=\"1\">可溶和不可溶两头都有用，别只吃一种。绿叶菜水分占九成，纤维特别少，靠它凑够 25g 得吃几斤，不现实，可以作为补充。</li></ul>",
     "主观证据等级": "B",
     "来源": "<a href=\"https://book.douban.com/subject/35885945/\" target=\"_blank\" rel=\"noopener noreferrer\">中国营养学会. 中国居民膳食指南（2022） [M]. 北京：人民卫生出版社，2022.</a>",
-    "anchor": "c-4-18",
+    "anchor": "c-4-17",
     "level": "B",
     "src_done": true
    },
    {
-    "no": 19,
+    "no": 18,
     "title": "酸奶要不要吃？",
     "sec_no": 4,
     "sec": "饮食",
@@ -1148,12 +1131,12 @@
     "为什么": "酸奶可以提供优质蛋白质、益生菌和饱腹感，牛奶发酵后乳糖减少，乳糖不耐人群比鲜牛奶更好耐受；消化吸收率高，亮氨酸充足，可以触发肌蛋白合成。普通酸奶中通常糖的添加量特别大，以市场常见的90g杯装酸奶，其中通常添加6-10g糖以保证口感，这等于在吃<strong>甜点</strong>，多出来的热量把好处抵掉了。",
     "主观证据等级": "B",
     "来源": "<a href=\"https://pubmed.ncbi.nlm.nih.gov/31864419/\" target=\"_blank\" rel=\"noopener noreferrer\">JÄGER R, MOHR A E, CARPENTER K C, et al. ISSN position stand: probiotics [J]. Journal of the International Society of Sports Nutrition, 2019, 16 (1): 62.</a>",
-    "anchor": "c-4-19",
+    "anchor": "c-4-18",
     "level": "B",
     "src_done": true
    },
    {
-    "no": 20,
+    "no": 19,
     "title": "练之前要不要吃东西？",
     "sec_no": 4,
     "sec": "饮食",
@@ -1162,15 +1145,15 @@
     "mirror": null,
     "总结性建议": "两种都行，练前吃不吃不影响你长多少肌肉。挑你练得下去的那种。",
     "具体地": "<ul><li data-i=\"1\">空腹练：早上起来直接去，不晕不虚、重量不掉，就这么练。</li><li data-i=\"1\">吃了再练：练前 1–2 小时吃点碳水（一碗饭、两个包子、一根香蕉都算），适合训练超过一小时、组数多、或者空腹做的时候发虚的人。</li><li data-i=\"1\">怕「吃了练会变胖」的，这个担心可以放下——决定胖瘦的是全天吃了多少，练前那顿影响很小。</li><li data-i=\"1\">不管空腹还是吃过，蛋白质一天吃够 1.5 倍体重，比练前吃不吃重要得多。</li></ul>",
-    "为什么": "2025 年一篇系统综述把空腹和进食状态下的力量训练放在一起比，去脂体重、肌肉横截面积、力量三项都没有显著差异（p 分别是 0.436、0.366、0.318）；同期一项 12 周随机对照试验也发现，两组股四头肌厚度（+1.21 vs +1.18 cm）、卧推（+10.5 vs +4.9 kg）、腿屈伸（+28.5 vs +29.3 kg）都涨了，组间没有差别。唯一偏向空腹的指标是体脂（p = 0.043），但这个 meta 只纳入 4 篇研究、其中 3 篇偏倚风险高，方向可以参考，精度别当真。练前那顿真正起作用的地方是当次表现——长时间有氧练前进食能提升表现，短时长的没有差别，力量训练这边还缺高质量的直接研究。这套证据都来自早晨空腹（overnight fasted），傍晚训练前吃不吃还没有直接研究；如果你在意的是减脂，把一天的热量往前放，比纠结练前那一顿更有意义（见第 <a data-go=\"c-4-21\" title=\"跳到 4. 三餐的热量该怎么分配？\">21</a> 条）。",
+    "为什么": "2025 年一篇系统综述把空腹和进食状态下的力量训练放在一起比，去脂体重、肌肉横截面积、力量三项都没有显著差异（p 分别是 0.436、0.366、0.318）；同期一项 12 周随机对照试验也发现，两组股四头肌厚度（+1.21 vs +1.18 cm）、卧推（+10.5 vs +4.9 kg）、腿屈伸（+28.5 vs +29.3 kg）都涨了，组间没有差别。唯一偏向空腹的指标是体脂（p = 0.043），但这个 meta 只纳入 4 篇研究、其中 3 篇偏倚风险高，方向可以参考，精度别当真。练前那顿真正起作用的地方是当次表现——长时间有氧练前进食能提升表现，短时长的没有差别，力量训练这边还缺高质量的直接研究。这套证据都来自早晨空腹（overnight fasted），傍晚训练前吃不吃还没有直接研究；如果你在意的是减脂，把一天的热量往前放，比纠结练前那一顿更有意义（见第 <a data-go=\"c-4-20\" title=\"跳到 4. 三餐的热量该怎么分配？\">20</a> 条）。",
     "主观证据等级": "A",
     "来源": "<a href=\"https://pubmed.ncbi.nlm.nih.gov/41316673/\" target=\"_blank\" rel=\"noopener noreferrer\">VIEIRA A F, BLANCO-RAMBO E, MACEDO R C O, et al. Resistance training performed in the fasted state compared to the fed state on body composition and strength in adults: a systematic review with meta-analysis [J]. Journal of Bodywork and Movement Therapies, 2025, 45: 99-109.</a><br><a href=\"https://pubmed.ncbi.nlm.nih.gov/40335157/\" target=\"_blank\" rel=\"noopener noreferrer\">VIEIRA A F, BLANCO-RAMBO E, BANDEIRA-GUIMARÃES M, et al. Impact of overnight fasted state versus fed state on adaptations to resistance training: a randomized clinical trial [J]. International Journal of Sport Nutrition and Exercise Metabolism, 2025, 35(4): 291-302.</a><br><a href=\"https://pubmed.ncbi.nlm.nih.gov/29315892/\" target=\"_blank\" rel=\"noopener noreferrer\">AIRD T P, DAVIES R W, CARSON B P. Effects of fasted vs fed-state exercise on performance and post-exercise metabolism: a systematic review and meta-analysis [J]. Scandinavian Journal of Medicine &amp; Science in Sports, 2018, 28(5): 1476-1493.</a>",
-    "anchor": "c-4-20",
+    "anchor": "c-4-19",
     "level": "A",
     "src_done": true
    },
    {
-    "no": 21,
+    "no": 20,
     "title": "三餐的热量该怎么分配？",
     "sec_no": 4,
     "sec": "饮食",
@@ -1178,16 +1161,16 @@
     "file": "04-饮食.md",
     "mirror": null,
     "总结性建议": "对于新手来说，直接按早 30%、午 40%、晚 30% 来分配全天的热量，早上练、下午练、晚上练都用这套。",
-    "具体地": "<table><thead><tr><th>餐次</th><th>占比</th><th>这样安排的效果</th></tr></thead><tbody><tr><td>早饭</td><td><strong>30%</strong></td><td>上午不饿，午饭前不失控</td></tr><tr><td>午饭</td><td><strong>40%</strong></td><td>全天最大一份，下午有能量</td></tr><tr><td>晚饭</td><td><strong>30%</strong></td><td>吃得不撑、不影响睡觉</td></tr></tbody></table><p>比例是个起点，不是开关：饿了就前后挪，一天吃够、不失控，比具体几比几重要。练前那一顿吃不吃、吃多少，见第 <a data-go=\"c-4-20\" title=\"跳到 4. 练之前要不要吃东西？\">20</a> 条；要加餐也从当天总量里出，不算额外一份。</p><ul><li data-i=\"1\">减脂：缺口先定住。想白天更饱、少失控，就往早、午挪；挪完晚上训练发虚、练后特别饿，就挪回来。</li><li data-i=\"1\">增肌：只看全天总量够不够（体重和力量有没有往上走），比例怎么分都行，别让某一餐撑到吃不下下一餐。</li><li data-i=\"1\">两种人一样：蛋白质分到每餐里，别白天几乎不吃、晚上一次补齐。</li></ul>",
+    "具体地": "<table><thead><tr><th>餐次</th><th>占比</th><th>这样安排的效果</th></tr></thead><tbody><tr><td>早饭</td><td><strong>30%</strong></td><td>上午不饿，午饭前不失控</td></tr><tr><td>午饭</td><td><strong>40%</strong></td><td>全天最大一份，下午有能量</td></tr><tr><td>晚饭</td><td><strong>30%</strong></td><td>吃得不撑、不影响睡觉</td></tr></tbody></table><p>比例是个起点，不是开关：饿了就前后挪，一天吃够、不失控，比具体几比几重要。练前那一顿吃不吃、吃多少，见第 <a data-go=\"c-4-19\" title=\"跳到 4. 练之前要不要吃东西？\">19</a> 条；要加餐也从当天总量里出，不算额外一份。</p><ul><li data-i=\"1\">减脂：缺口先定住。想白天更饱、少失控，就往早、午挪；挪完晚上训练发虚、练后特别饿，就挪回来。</li><li data-i=\"1\">增肌：只看全天总量够不够（体重和力量有没有往上走），比例怎么分都行，别让某一餐撑到吃不下下一餐。</li><li data-i=\"1\">两种人一样：蛋白质分到每餐里，别白天几乎不吃、晚上一次补齐。</li></ul>",
     "为什么": "<ul><li data-i=\"1\">减脂这边的最新证据不支持“必须早吃”：2024 年 JAMA Network Open 的 meta 里，涉及热量分配的 4 项随机试验（272 人）合起来看，把热量往前放的组多减 1.75 kg（95% CI −2.37 到 −1.13），但作者给这块证据的确定性评的是<strong>低</strong>，并明确说不能据此推出最佳比例，也不能把体重变化都当脂肪变化。</li><li data-i=\"1\">更能说明问题的是一个等热量交叉试验：30 名超重或肥胖成人，两种分法各吃 4 周——早 45% / 午 35% / 晚 20% 对早 20% / 午 35% / 晚 45%——体重下降和全天能量消耗<strong>都没有显著差异</strong>，但早餐吃得多那一组<strong>饥饿感和食欲明显更低</strong>。所以“白天多吃”的价值在食欲和能不能坚持，不在多烧热量。</li><li data-i=\"1\">增肌这边，没有任何试验证明某个早午晚热量比例能把增肌最大化。有依据的是蛋白质：ISSN 立场文件建议多数运动人群全天 1.4–2.0 g/kg，分散到全天吃，每次 20–40 g、间隔 3–4 小时；但“严格平均分配是否一定多长肌肉”，长期研究结论并不一致。实用重点是每餐都吃到蛋白质，别指望晚餐一次补齐。</li></ul>",
     "主观证据等级": "B",
     "来源": "<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC11530941/\" target=\"_blank\" rel=\"noopener noreferrer\">LIU H Y, ESO A A, COOK N, et al. Meal timing and anthropometric and metabolic outcomes: a systematic review and meta-analysis [J]. JAMA Network Open, 2024, 7(11): e2442163.</a><br><a href=\"https://pubmed.ncbi.nlm.nih.gov/36087576/\" target=\"_blank\" rel=\"noopener noreferrer\">RUDDICK-COLLINS L C, MORGAN P J, FYFE C L, et al. Timing of daily calorie loading affects appetite and hunger responses without changes in energy metabolism in healthy subjects with obesity [J]. Cell Metabolism, 2022, 34(10): 1472-1485.e6.</a><br><a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/\" target=\"_blank\" rel=\"noopener noreferrer\">JÄGER R, KERKSICK C M, CAMPBELL B I, et al. International Society of Sports Nutrition position stand: protein and exercise [J]. Journal of the International Society of Sports Nutrition, 2017, 14: 20.</a><br><a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC7285146/\" target=\"_blank\" rel=\"noopener noreferrer\">HUDSON J L, BERGIA R E, CAMPBELL W W. Protein distribution and muscle-related outcomes: does the evidence support the concept? [J]. Nutrients, 2020, 12(5): 1441.</a>",
-    "anchor": "c-4-21",
+    "anchor": "c-4-20",
     "level": "B",
     "src_done": true
    },
    {
-    "no": 22,
+    "no": 21,
     "title": "一份可参考的一日饮食清单",
     "sec_no": 4,
     "sec": "饮食",
@@ -1196,10 +1179,10 @@
     "mirror": null,
     "总结性建议": "仅给出一份示例。",
     "具体地": "<p>总目标：1999 kcal｜实际摄入：1982 kcal，总计：蛋白质 111g，脂肪 53g，碳水 271g</p><table><thead><tr><th>餐次</th><th>食物</th><th>重量</th><th>热量 (kcal)</th><th>蛋白质 (g)</th><th>脂肪 (g)</th><th>碳水 (g)</th></tr></thead><tbody><tr><td>早餐</td><td>红薯</td><td>223 g</td><td>143</td><td>2</td><td>0</td><td>34</td></tr><tr><td>早餐</td><td>无糖酸奶</td><td>300 g</td><td>196</td><td>10</td><td>11</td><td>14</td></tr><tr><td>早餐</td><td>鸡蛋</td><td>2 个</td><td>144</td><td>13</td><td>9</td><td>3</td></tr><tr><td>早餐</td><td>奇亚籽</td><td>5 g</td><td>22</td><td>1</td><td>2</td><td>0</td></tr><tr><td>早餐</td><td>冷冻蓝莓</td><td>50 g</td><td>28</td><td>0</td><td>0</td><td>7</td></tr><tr><td>早餐小计</td><td>-</td><td>-</td><td><strong>533</strong></td><td><strong>26</strong></td><td><strong>22</strong></td><td><strong>58</strong></td></tr><tr><td>午餐</td><td>土豆</td><td>228 g</td><td>196</td><td>6</td><td>0</td><td>43</td></tr><tr><td>午餐</td><td>酵母蛋白粉</td><td>45 g</td><td>168</td><td>34</td><td>2</td><td>4</td></tr><tr><td>午餐</td><td>全脂牛奶</td><td>200 g</td><td>122</td><td>6</td><td>7</td><td>10</td></tr><tr><td>午餐</td><td>山姆烧烤混合坚果</td><td>30 g</td><td>188</td><td>5</td><td>17</td><td>6</td></tr><tr><td>午餐</td><td>彩椒</td><td>150 g</td><td>39</td><td>1</td><td>0</td><td>9</td></tr><tr><td>午餐</td><td>绿甘蓝</td><td>200 g</td><td>50</td><td>3</td><td>0</td><td>12</td></tr><tr><td>午餐小计</td><td>-</td><td>-</td><td><strong>763</strong></td><td><strong>55</strong></td><td><strong>26</strong></td><td><strong>84</strong></td></tr><tr><td>晚餐</td><td>五色粗粮</td><td>150 g</td><td>482</td><td>14</td><td>3</td><td>100</td></tr><tr><td>晚餐</td><td>石斑鱼片</td><td>100 g</td><td>95</td><td>13</td><td>3</td><td>3</td></tr><tr><td>晚餐</td><td>香蕉</td><td>1 根</td><td>110</td><td>2</td><td>0</td><td>26</td></tr><tr><td>晚餐小计</td><td>-</td><td>-</td><td><strong>686</strong></td><td><strong>29</strong></td><td><strong>6</strong></td><td><strong>129</strong></td></tr><tr><td>合计</td><td>-</td><td>-</td><td><strong>1982</strong></td><td><strong>110</strong></td><td><strong>54</strong></td><td><strong>271</strong></td></tr></tbody></table><blockquote>注：原始面板标注蛋白 111g，表格求和 110g，属于食材数据库微小误差，不影响参考。</blockquote>",
-    "为什么": "大家可以根据第 <a data-go=\"c-4-17\" title=\"跳到 4. 有没有食材清单方便采购？\">17</a> 条推荐的清单中自行搭配，只要计算后热量达标、三大营养素达标即可！",
+    "为什么": "大家可以根据第 <a data-go=\"c-4-16\" title=\"跳到 4. 有没有食材清单方便采购？\">16</a> 条推荐的清单中自行搭配，只要计算后热量达标、三大营养素达标即可！",
     "主观证据等级": "B",
     "来源": "无",
-    "anchor": "c-4-22",
+    "anchor": "c-4-21",
     "level": "B",
     "src_done": true
    }
